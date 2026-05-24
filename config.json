@@ -1,0 +1,63 @@
+{
+
+  "log": {
+
+    "loglevel": "warning"
+
+  },
+
+  "inbounds": [
+
+    {
+
+      "port": 443,
+
+      "protocol": "vless",
+
+      "settings": {
+
+        "clients": [
+
+          {
+
+            "id": "e43b177d-7da6-466d-a60d-85faeef95b77",
+
+            "level": 0
+
+          }
+
+        ],
+
+        "decryption": "none"
+
+      },
+
+      "streamSettings": {
+
+        "network": "ws",
+
+        "security": "none",
+
+        "wsSettings": {
+
+          "path": "/"
+
+        }
+
+      }
+
+    }
+
+  ],
+
+  "outbounds": [
+
+    {
+
+      "protocol": "freedom"
+
+    }
+
+  ]
+
+}
